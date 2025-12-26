@@ -1,0 +1,6 @@
+com\example\hadoop\GradeAnalysisDriver.class
+com\example\service\HdfsToMysqlService.class
+org\springframework\core\JdkVersion.class
+com\example\hadoop\GradeAnalysisMapper.class
+com\example\hadoop\GradeAnalysisReducer.class
+com\example\hadoop\StudentGrade.class
